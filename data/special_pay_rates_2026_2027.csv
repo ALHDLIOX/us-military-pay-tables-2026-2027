@@ -1,0 +1,9 @@
+rate_id,year,scenario,status,monthly_usd,annual_usd,note
+e1_under_4_months,2026,dfas_2026_published,published,2225.70,26708.40,E-1 basic pay during first 4 months of active duty (DFAS).
+senior_enlisted_advisor_czte_base,2026,dfas_2026_published,published,11166.90,134002.80,DFAS Enlisted Note 3 base rate used for officer Combat Zone Tax Exclusion (CZTE) monthly cap (plus actual HFP/IDP).
+e1_under_4_months,2027,presidential_2027_alternative,projected,2381.50,28578.00,Projected under Presidential Alternative Plan (H.Doc. 119-189) (E-1 tier).
+senior_enlisted_advisor_czte_base,2027,presidential_2027_alternative,projected,11836.91,142042.92,Projected under Presidential Alternative Plan (H.Doc. 119-189) (E-9 tier).
+e1_under_4_months,2027,ndaa_2027_negotiated,projected,2359.24,28310.88,Projected under H.R. 11244 § 601 (FY2027 NDAA bill) (E-1 tier).
+senior_enlisted_advisor_czte_base,2027,ndaa_2027_negotiated,projected,11836.91,142042.92,Projected under H.R. 11244 § 601 (FY2027 NDAA bill) (E-9 tier).
+e1_under_4_months,2027,eci_2027_default,projected,2305.83,27669.96,Projected under Statutory ECI Baseline (3.6%) (E-1 tier).
+senior_enlisted_advisor_czte_base,2027,eci_2027_default,projected,11568.91,138826.92,Projected under Statutory ECI Baseline (3.6%) (E-9 tier).
